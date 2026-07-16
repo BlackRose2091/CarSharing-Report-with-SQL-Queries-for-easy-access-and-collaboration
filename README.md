@@ -311,11 +311,10 @@ Part 3 (Sep - Dec):
 
 To ensure easy access and collaboration for the marketing and operations teams, all processed dataset tables have been organized and uploaded to a public cloud directory.
 
-📁 Google Drive Project Folder: 👉 CLICK HERE TO ACCESS GOOGLE DRIVE FOLDER
-
+## 📁 Google Drive Project Folder: 👉 (https://drive.google.com/drive/folders/1Dyzr2NyBdC4VXjm8MTo4ZQlGUnQ35KI_?usp=drive_link)
 Inside this folder, you will find:
 
-YourFirstName_SIWES_Project.gdoc (The master spreadsheet containing your cleaned data and formula columns)
+Cherish_SIWES_Project.xlsx (The master spreadsheet containing your cleaned data and formula columns)
 
 CarSharing_df.csv (The normalized transaction table)
 
